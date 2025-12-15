@@ -42,7 +42,7 @@
     "@flagkit/config": "workspace:*",
     "@flagkit/types": "workspace:*",
     "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^16.3.0",
+    "@testing-library/react": "^16.3.1",
     "@testing-library/user-event": "^14.6.1",
     "@types/node": "^20.10.6",
     "@types/react": "^18.2.46",
@@ -55,6 +55,6 @@
     "postcss": "^8.4.32",
     "tailwindcss": "^3.4.0",
     "typescript": "^5.3.3",
-    "vitest": "^4.0.8"
+    "vitest": "^4.0.15"
   }
 }
