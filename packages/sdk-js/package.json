@@ -34,16 +34,16 @@
     "@flagkit/config": "workspace:*",
     "@types/node": "^20.10.6",
     "@types/ws": "^8.18.1",
-    "@typescript-eslint/eslint-plugin": "^6.17.0",
-    "@typescript-eslint/parser": "^6.17.0",
-    "@vitest/coverage-v8": "^4.0.8",
+    "@typescript-eslint/eslint-plugin": "^8.54.0",
+    "@typescript-eslint/parser": "^8.54.0",
+    "@vitest/coverage-v8": "^4.0.18",
     "eslint": "^8.56.0",
-    "happy-dom": "^20.0.10",
+    "happy-dom": "^20.5.0",
     "node-fetch": "^3.3.2",
-    "tsup": "^8.0.1",
+    "tsup": "^8.5.1",
     "typescript": "^5.3.3",
     "vitest": "^4.0.8",
-    "ws": "^8.18.3"
+    "ws": "^8.19.0"
   },
   "files": [
     "dist"
